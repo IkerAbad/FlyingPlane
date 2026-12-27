@@ -9,7 +9,7 @@ Ejercicio de Unity (abril de 2023): un avión que avanza solo y se inclina con l
 - `SpinningPropeller.cs`: hace girar la hélice.
 - `Assets/Scenes/Challenge 1.unity`: la escena del reto.
 
-No lo he ejecutado desde aquí: Unity no está disponible en mi entorno de revisión, así que no he comprobado que abra y funcione.
+No está probado en versiones recientes de Unity.
 
 ## Cómo abrirlo
 
@@ -32,7 +32,7 @@ Unity exercise (April 2023): a plane that flies forward on its own and tilts wit
 - `SpinningPropeller.cs`: spins the propeller.
 - `Assets/Scenes/Challenge 1.unity`: the challenge scene.
 
-I have not run it from here: Unity is not available in my review environment, so I have not checked that it opens and works.
+It has not been tested in recent Unity versions.
 
 ## Opening it
 
